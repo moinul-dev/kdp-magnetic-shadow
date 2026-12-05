@@ -1,0 +1,29 @@
+name: Build Magnetic Shadow Paperback
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install ReportLab
+        run: pip install reportlab
+
+      - name: Generate 80-Page Interior & Cover PDFs
+        run: python build_magnetic_shadow.py
+
+      - name: Upload KDP PDFs
+        uses: actions/upload-artifact@v4
+        with:
+          name: Magnetic_Shadow_Paperback_Files
+          path: output/
