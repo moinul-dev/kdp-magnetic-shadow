@@ -178,7 +178,7 @@ BOOK_DATA = [
         "caption": "Figure 5.1 — The Sovereignty Triad: Internal Anchor, Measured Response, Clean Exit",
         "sections": [
             {
-                "heading": "5.1 Governing the Territory Between Stimulus and Response",
+                "heading": "5.1 Governing Stimulus and Response",
                 "body": [
                     "Emotional sovereignty is the quiet certainty that your inner equilibrium belongs solely to you. External storms—criticism, sudden distance, rejection, or social friction—may register on your awareness, yet they do not capsize your vessel.",
                     "Stoic philosophy and modern behavioral science converge on a timeless principle: between stimulus and response lies a sovereign territory. Whoever governs that territory governs your life.",
@@ -210,6 +210,25 @@ BOOK_DATA = [
     }
 ]
 
+SCENARIOS = [
+    ("SCENARIO 01 — THE SUDDEN SILENCE TEST",
+     "Situation: Someone who previously engaged warmly suddenly turns distant without explanation, testing whether you will chase for reassurance.",
+     "Reactive Trap: Sending multiple follow-up messages, asking 'Did I do something wrong?', or over-accommodating to restore warmth.",
+     "Sovereign Move: Match the space calmly. Redirect your energy back to your mission and let silence reveal their true intent without chasing."),
+    ("SCENARIO 02 — THE GUILT-TRIP BOUNDARY",
+     "Situation: You decline an unreasonable request, and the other person responds with 'I guess I expected too much from you.'",
+     "Reactive Trap: Immediately apologizing, justifying your schedule for ten minutes, or reversing your boundary out of guilt.",
+     "Sovereign Move: Hold a three-second pause and answer neutrally: 'I understand you're disappointed, and I still won't be able to take that on.'"),
+    ("SCENARIO 03 — THE PUBLIC PROVOCATION",
+     "Situation: In a group or workplace setting, someone makes a subtle sarcastic jab aimed at provoking an emotional reaction.",
+     "Reactive Trap: Snapping back defensively, losing composure, or appearing visibly rattled in front of observers.",
+     "Sovereign Move: Maintain relaxed posture, hold brief steady eye contact, and either let the remark hang in silence or pivot calmly to the core topic."),
+    ("SCENARIO 04 — THE BREADCRUMB LOOP",
+     "Situation: An acquaintance or romantic interest offers minimal, sporadic effort just enough to keep you waiting on standby.",
+     "Reactive Trap: Accepting last-minute plans while keeping your calendar open in hopes of deeper consistency.",
+     "Sovereign Move: Invest only in reciprocal energy. Keep your standards clear and step away cleanly when consistency fails to appear.")
+]
+
 INK = colors.Color(24/255, 24/255, 28/255)
 CHARCOAL = colors.Color(18/255, 20/255, 26/255)
 MUTED = colors.Color(95/255, 98/255, 108/255)
@@ -232,9 +251,9 @@ def draw_diagram(c, kind, cx, cy, size=1.35 * inch, dark_mode=False):
         c.setFillColor(colors.Color(42/255, 45/255, 55/255) if dark_mode else colors.Color(225/255, 223/255, 216/255))
         c.wedge(cx - size * 0.44, cy - size * 0.44, cx + size * 0.44, cy + size * 0.44, 180, 180, fill=1, stroke=1)
         c.setFillColor(fg)
-        c.setFont("Helvetica-Bold", 7)
-        c.drawCentredString(cx, cy + size * 0.54, "CONSCIOUS PERSONA")
-        c.drawCentredString(cx, cy - size * 0.63, "INTEGRATED SHADOW")
+        c.setFont("Helvetica-Bold", 6.5)
+        c.drawCentredString(cx, cy + size * 0.56, "CONSCIOUS PERSONA")
+        c.drawCentredString(cx, cy - size * 0.65, "INTEGRATED SHADOW")
 
     elif kind == "attention_prism":
         pts = [(cx, cy + size * 0.74), (cx - size * 0.74, cy - size * 0.56), (cx + size * 0.74, cy - size * 0.56)]
@@ -250,24 +269,24 @@ def draw_diagram(c, kind, cx, cy, size=1.35 * inch, dark_mode=False):
         c.drawCentredString(cx, cy - size * 0.17, "FOCUS")
 
     elif kind == "polarity_orbit":
-        c.ellipse(cx - size * 0.84, cy - size * 0.42, cx + size * 0.84, cy + size * 0.42, stroke=1, fill=0)
-        c.ellipse(cx - size * 0.62, cy - size * 0.28, cx + size * 0.62, cy + size * 0.28, stroke=1, fill=0)
-        c.circle(cx - size * 0.34, cy, size * 0.17, stroke=1, fill=1)
-        c.circle(cx + size * 0.34, cy, size * 0.17, stroke=1, fill=0)
-        c.setFont("Helvetica-Bold", 6.8)
-        c.drawCentredString(cx - size * 0.34, cy - size * 0.54, "CORE ANCHOR")
-        c.drawCentredString(cx + size * 0.34, cy - size * 0.54, "POLARITY ORBIT")
+        c.ellipse(cx - size * 0.90, cy - size * 0.42, cx + size * 0.90, cy + size * 0.42, stroke=1, fill=0)
+        c.ellipse(cx - size * 0.66, cy - size * 0.28, cx + size * 0.66, cy + size * 0.28, stroke=1, fill=0)
+        c.circle(cx - size * 0.38, cy, size * 0.17, stroke=1, fill=1)
+        c.circle(cx + size * 0.38, cy, size * 0.17, stroke=1, fill=0)
+        c.setFont("Helvetica-Bold", 6.2)
+        c.drawCentredString(cx - size * 0.44, cy - size * 0.58, "CORE ANCHOR")
+        c.drawCentredString(cx + size * 0.44, cy - size * 0.58, "POLARITY ORBIT")
 
     elif kind == "shield_matrix":
-        r = size * 0.64
+        r = size * 0.74
         c.rect(cx - r, cy - r, 2 * r, 2 * r, stroke=1, fill=0)
         c.line(cx - r, cy, cx + r, cy)
         c.line(cx, cy - r, cx, cy + r)
-        c.setFont("Helvetica-Bold", 6.8)
-        c.drawCentredString(cx - r * 0.5, cy + r * 0.46, "1. STIMULUS")
-        c.drawCentredString(cx + r * 0.5, cy + r * 0.46, "2. 3-SEC PAUSE")
-        c.drawCentredString(cx - r * 0.5, cy - r * 0.54, "3. FACT FILTER")
-        c.drawCentredString(cx + r * 0.5, cy - r * 0.54, "4. SOVEREIGNTY")
+        c.setFont("Helvetica-Bold", 5.8)
+        c.drawCentredString(cx - r * 0.50, cy + r * 0.46, "1. STIMULUS")
+        c.drawCentredString(cx + r * 0.50, cy + r * 0.46, "2. 3-SEC PAUSE")
+        c.drawCentredString(cx - r * 0.50, cy - r * 0.54, "3. FACT FILTER")
+        c.drawCentredString(cx + r * 0.50, cy - r * 0.54, "4. SOVEREIGNTY")
 
     else:
         for rad in [0.76, 0.52, 0.28]:
@@ -295,7 +314,6 @@ def draw_running_header_footer(c, W, page_num, chapter_label):
     c.restoreState()
 
 def draw_dropcap_paragraph(c, text, x, y, max_w, font="Times-Roman", size=11.3, leading=16.5):
-    """Draws first paragraph of a chapter with a classic 3-line editorial Drop Cap."""
     first_char = text[0]
     rest = text[1:]
     c.saveState()
@@ -305,7 +323,6 @@ def draw_dropcap_paragraph(c, text, x, y, max_w, font="Times-Roman", size=11.3, 
     c.drawString(x, y - 24, first_char)
 
     c.setFont(font, size)
-    # First 3 lines indented beside drop cap
     indent_w = max_w - drop_w
     words = rest.split(" ")
     cur_line = ""
@@ -364,7 +381,6 @@ def draw_law_box(c, title, body, x, y, max_w):
     c.setStrokeColor(INK)
     c.setLineWidth(0.9)
     c.rect(x, y - box_h + 10, max_w, box_h, fill=1, stroke=1)
-    # Dark header bar inside box
     c.setFillColor(CHARCOAL)
     c.rect(x, y - 12, max_w, 22, fill=1, stroke=0)
     c.setFillColor(colors.white)
@@ -379,13 +395,13 @@ def draw_law_box(c, title, body, x, y, max_w):
     c.restoreState()
     return y - box_h - 6
 
-def build_interior(pdf_path, total_target_pages=80):
+def build_interior(pdf_path):
     W, H = 6.0 * inch, 9.0 * inch
     c = canvas.Canvas(pdf_path, pagesize=(W, H))
     c.setTitle("The Magnetic Shadow")
     c.setAuthor("Md Moinul Islam")
 
-    # Page 1: Luxury Half Title
+    # Page 1: Half Title
     c.setFont("Times-Roman", 10)
     c.setFillColor(MUTED)
     c.drawCentredString(W / 2, 5.85 * inch, "P R I M A L   P S Y C H E   E D I T I O N")
@@ -429,7 +445,7 @@ def build_interior(pdf_path, total_target_pages=80):
     c.drawCentredString(W / 2, 1.78 * inch, "P R I M A L   P S Y C H E")
     c.showPage()
 
-    # Page 4: Copyright & Edition Note
+    # Page 4: Copyright Page
     c.setFillColor(INK)
     c.setFont("Times-Bold", 10)
     c.drawString(0.85 * inch, 4.10 * inch, "THE MAGNETIC SHADOW")
@@ -456,32 +472,38 @@ def build_interior(pdf_path, total_target_pages=80):
     c.drawCentredString(W / 2, 7.65 * inch, "CONTENTS")
     c.setLineWidth(1.2)
     c.line(1.2 * inch, 7.42 * inch, W - 1.2 * inch, 7.42 * inch)
-    ty = 6.80 * inch
+    ty = 6.85 * inch
     for ch in BOOK_DATA:
         c.setFont("Helvetica-Bold", 8.5)
         c.setFillColor(MUTED)
         c.drawString(0.95 * inch, ty + 0.16 * inch, ch["num"])
         c.setFillColor(INK)
-        c.setFont("Times-Bold", 11.5)
+        c.setFont("Times-Bold", 11.2)
         c.drawString(0.95 * inch, ty - 0.02 * inch, ch["title"])
-        c.setFont("Times-Italic", 9.8)
+        c.setFont("Times-Italic", 9.5)
         c.setFillColor(MUTED)
-        c.drawString(0.95 * inch, ty - 0.22 * inch, ch["subtitle"])
+        c.drawString(0.95 * inch, ty - 0.21 * inch, ch["subtitle"])
         c.setStrokeColor(RULE_GRAY)
         c.setLineWidth(0.4)
-        c.line(0.95 * inch, ty - 0.34 * inch, W - 0.95 * inch, ty - 0.34 * inch)
-        ty -= 0.88 * inch
+        c.line(0.95 * inch, ty - 0.32 * inch, W - 0.95 * inch, ty - 0.32 * inch)
+        ty -= 0.80 * inch
+    c.setFont("Helvetica-Bold", 8.5)
+    c.setFillColor(MUTED)
+    c.drawString(0.95 * inch, ty + 0.14 * inch, "APPENDIX & FIELD PLAYBOOKS")
+    c.setFillColor(INK)
+    c.setFont("Times-Bold", 11.2)
+    c.drawString(0.95 * inch, ty - 0.04 * inch, "THE TEN SHADOW LAWS & REAL-WORLD SCENARIOS")
     c.showPage()
 
     page_num = 6
     margin = 0.85 * inch
     tw = W - 2 * margin
 
+    # Pages 6 to 30: 5 Rich Chapters (5 pages per chapter = 25 pages)
     for ch in BOOK_DATA:
-        # 1. DRAMATIC DARK CHAPTER OPENER PAGE
+        # Dark Chapter Opener
         c.setFillColor(CHARCOAL)
         c.rect(0, 0, W, H, fill=1, stroke=0)
-        # Giant subtle Roman numeral watermark
         c.setFillColor(colors.Color(30/255, 33/255, 42/255))
         c.setFont("Times-Bold", 165)
         c.drawCentredString(W / 2, 5.45 * inch, ch["roman"])
@@ -505,9 +527,8 @@ def build_interior(pdf_path, total_target_pages=80):
         c.setFont("Times-Italic", 11)
         c.drawCentredString(W / 2, ty_op - 0.05 * inch, ch["subtitle"])
 
-        draw_diagram(c, ch["diagram"], W / 2, 3.85 * inch, size=1.35 * inch, dark_mode=True)
+        draw_diagram(c, ch["diagram"], W / 2, 3.85 * inch, size=1.30 * inch, dark_mode=True)
 
-        # Opener Quote at bottom
         q_lines = simpleSplit(ch["opener_quote"], "Times-Italic", 10.5, W - 1.8 * inch)
         qy_op = 1.95 * inch
         c.setFillColor(colors.Color(214/255, 184/255, 118/255))
@@ -520,39 +541,35 @@ def build_interior(pdf_path, total_target_pages=80):
         c.drawCentredString(W / 2, 0.52 * inch, f"— {page_num} —")
         c.showPage(); page_num += 1
 
-        # 2. SECTION 1 ESSAY + DROP CAP + PULL QUOTE
+        # Section 1 Essay + Drop Cap + Pull Quote
         sec1 = ch["sections"][0]
         draw_running_header_footer(c, W, page_num, ch["num"])
         y = 7.95 * inch
-        c.setFillColor(INK)
-        c.setFont("Times-Bold", 14.5)
-        c.drawString(margin, y, sec1["heading"])
-        y -= 0.34 * inch
+        y = draw_wrapped(c, sec1["heading"], margin, y, tw, font="Times-Bold", size=14, leading=18) - 0.14 * inch
         y = draw_dropcap_paragraph(c, sec1["body"][0], margin, y, tw) - 0.14 * inch
         y = draw_pull_quote(c, sec1["pull_quote"], margin, y, tw) - 0.08 * inch
         y = draw_wrapped(c, sec1["body"][1], margin, y, tw) - 0.14 * inch
         y = draw_wrapped(c, sec1["body"][2], margin, y, tw)
         c.showPage(); page_num += 1
 
-        # 3. DIAGRAM + SHADOW LAW I + COMPARISON MATRIX
+        # Diagram + Shadow Law I + Comparison Matrix
         draw_running_header_footer(c, W, page_num, ch["num"])
         y = 7.92 * inch
         c.setFillColor(INK)
         c.setFont("Times-Bold", 13)
         c.drawString(margin, y, "Architectural Framework & Tactical Law")
         y -= 0.25 * inch
-        draw_diagram(c, ch["diagram"], W / 2, y - 1.15 * inch, size=1.10 * inch, dark_mode=False)
+        draw_diagram(c, ch["diagram"], W / 2, y - 1.15 * inch, size=1.08 * inch, dark_mode=False)
         y -= 2.48 * inch
         c.setFillColor(MUTED)
-        c.setFont("Times-Italic", 9)
+        c.setFont("Times-Italic", 8.8)
         c.drawCentredString(W / 2, y, ch["caption"])
-        y -= 0.30 * inch
+        y -= 0.28 * inch
         y = draw_law_box(c, sec1["law_title"], sec1["law_text"], margin, y, tw) - 0.18 * inch
 
-        # Two-Column Behavioral Contrast Table
         left_h, left_b, right_h, right_b = ch["comparison"]
         col_w = (tw - 0.18 * inch) / 2
-        box_h = 1.55 * inch
+        box_h = 1.50 * inch
         c.setStrokeColor(INK)
         c.setLineWidth(0.8)
         c.rect(margin, y - box_h, col_w, box_h, fill=0, stroke=1)
@@ -572,14 +589,11 @@ def build_interior(pdf_path, total_target_pages=80):
         draw_wrapped(c, right_b, margin + col_w + 0.30 * inch, y - 0.52 * inch, col_w - 0.24 * inch, size=9.8, leading=14)
         c.showPage(); page_num += 1
 
-        # 4. SECTION 2 DEEP DIVE + SHADOW LAW II
+        # Section 2 Deep Dive + Shadow Law II
         sec2 = ch["sections"][1]
         draw_running_header_footer(c, W, page_num, ch["num"])
         y = 7.95 * inch
-        c.setFillColor(INK)
-        c.setFont("Times-Bold", 14.5)
-        c.drawString(margin, y, sec2["heading"])
-        y -= 0.34 * inch
+        y = draw_wrapped(c, sec2["heading"], margin, y, tw, font="Times-Bold", size=14, leading=18) - 0.14 * inch
         y = draw_wrapped(c, sec2["body"][0], margin, y, tw) - 0.14 * inch
         y = draw_wrapped(c, sec2["body"][1], margin, y, tw) - 0.14 * inch
         y = draw_pull_quote(c, sec2["pull_quote"], margin, y, tw) - 0.08 * inch
@@ -587,7 +601,7 @@ def build_interior(pdf_path, total_target_pages=80):
         draw_law_box(c, sec2["law_title"], sec2["law_text"], margin, y, tw)
         c.showPage(); page_num += 1
 
-        # 5. SOVEREIGNTY SELF-AUDIT WORKBOOK PAGE
+        # Sovereignty Self-Audit Workbook Page
         draw_running_header_footer(c, W, page_num, ch["num"])
         y = 7.95 * inch
         c.setFillColor(INK)
@@ -608,25 +622,85 @@ def build_interior(pdf_path, total_target_pages=80):
             y -= 0.14 * inch
         c.showPage(); page_num += 1
 
-    # Remaining pages up to exact 80 pages: The Ten Laws Codex + Personal Sovereignty Charter
-    while page_num <= total_target_pages:
-        draw_running_header_footer(c, W, page_num, "THE SOVEREIGNTY CODEX")
+    # Pages 31-34: Real-World Scenario Playbooks (4 Rich Pages)
+    for sc_title, sc_sit, sc_trap, sc_move in SCENARIOS:
+        draw_running_header_footer(c, W, page_num, "TACTICAL PLAYBOOK")
         y = 7.92 * inch
         c.setFillColor(INK)
-        c.setFont("Times-Bold", 14.5)
-        c.drawString(margin, y, "PERSONAL SOVEREIGNTY CHARTER & FIELD NOTES")
+        c.setFont("Times-Bold", 14)
+        c.drawString(margin, y, sc_title)
+        y -= 0.22 * inch
+        c.setLineWidth(1.0)
+        c.line(margin, y, W - margin, y)
+        y -= 0.34 * inch
+        y = draw_wrapped(c, sc_sit, margin, y, tw, font="Times-Roman", size=11.2, leading=16) - 0.26 * inch
+        y = draw_law_box(c, "THE REACTIVE TRAP (WHAT ERODES GRAVITY)", sc_trap, margin, y, tw) - 0.22 * inch
+        y = draw_law_box(c, "THE SOVEREIGN RESPONSE (HOW TO HOLD FRAME)", sc_move, margin, y, tw) - 0.28 * inch
+        c.setFont("Times-Bold", 10.5)
+        c.setFillColor(INK)
+        c.drawString(margin, y, "Personal Field Note for Similar Situations:")
         y -= 0.28 * inch
-        c.setFont("Times-Italic", 10)
-        c.setFillColor(MUTED)
-        c.drawString(margin, y, "Record key behavioral patterns, boundaries, and strategic observations.")
-        y -= 0.42 * inch
         c.setStrokeColor(RULE_GRAY)
-        c.setLineWidth(0.65)
-        for _ in range(15):
+        for _ in range(5):
             c.line(margin, y, W - margin, y)
-            y -= 0.42 * inch
+            y -= 0.35 * inch
         c.showPage(); page_num += 1
 
+    # Pages 35-38: Complete Ten Shadow Laws Master Codex (4 Pages)
+    all_laws = []
+    for ch in BOOK_DATA:
+        for s in ch["sections"]:
+            all_laws.append((s["law_title"], s["law_text"]))
+
+    for batch_idx in range(0, len(all_laws), 3):
+        draw_running_header_footer(c, W, page_num, "THE TEN SHADOW LAWS")
+        y = 7.92 * inch
+        c.setFillColor(INK)
+        c.setFont("Times-Bold", 15)
+        c.drawString(margin, y, "CODEX OF THE TEN SHADOW LAWS")
+        y -= 0.24 * inch
+        c.setFont("Times-Italic", 9.8)
+        c.setFillColor(MUTED)
+        c.drawString(margin, y, "Quick-reference tactical synthesis for daily calibration.")
+        y -= 0.38 * inch
+        for l_title, l_body in all_laws[batch_idx:batch_idx+3]:
+            y = draw_law_box(c, l_title, l_body, margin, y, tw) - 0.24 * inch
+        c.showPage(); page_num += 1
+
+    # Pages 39-40: Personal Sovereignty Charter & Closing Plate (Total exact 40 Pages)
+    draw_running_header_footer(c, W, page_num, "SOVEREIGNTY CHARTER")
+    y = 7.92 * inch
+    c.setFillColor(INK)
+    c.setFont("Times-Bold", 14.5)
+    c.drawString(margin, y, "MY PERSONAL SOVEREIGNTY CHARTER")
+    y -= 0.26 * inch
+    c.setFont("Times-Italic", 10)
+    c.setFillColor(MUTED)
+    c.drawString(margin, y, "Write your non-negotiable standards below and sign your commitment.")
+    y -= 0.42 * inch
+    c.setStrokeColor(RULE_GRAY)
+    for _ in range(13):
+        c.line(margin, y, W - margin, y)
+        y -= 0.42 * inch
+    c.setFillColor(INK)
+    c.setFont("Times-Bold", 10)
+    c.drawString(margin, 1.35 * inch, "Signature: ___________________________      Date: ___________________")
+    c.showPage(); page_num += 1
+
+    # Page 40: Dark Closing Colophon Plate
+    c.setFillColor(CHARCOAL)
+    c.rect(0, 0, W, H, fill=1, stroke=0)
+    draw_diagram(c, "sovereign_crown", W / 2, 5.20 * inch, size=1.45 * inch, dark_mode=True)
+    c.setFillColor(colors.Color(214/255, 184/255, 118/255))
+    c.setFont("Times-Bold", 16)
+    c.drawCentredString(W / 2, 3.25 * inch, "P R I M A L   P S Y C H E")
+    c.setFillColor(colors.white)
+    c.setFont("Times-Italic", 10.5)
+    c.drawCentredString(W / 2, 2.85 * inch, "“Master your inner gravity, and the world adjusts its orbit.”")
+    c.setFillColor(colors.Color(150/255, 155/255, 165/255))
+    c.setFont("Times-Roman", 9)
+    c.drawCentredString(W / 2, 0.52 * inch, f"— {page_num} —")
+    c.showPage()
     c.save()
 
 def draw_head_maze_emblem(cov, fcx, cy, scale=1.0):
@@ -704,7 +778,9 @@ def draw_head_maze_emblem(cov, fcx, cy, scale=1.0):
         cov.rect(sx, cy - 1.6 * inch * scale, strip_w + 0.5, 3.4 * inch * scale, fill=1, stroke=0)
     cov.restoreState()
 
-def build_cover(pdf_path, pages=80):
+def build_cover(pdf_path, pages=40):
+    # 6 x 9 in White Paper Spine for 40 pages = 40 * 0.002252 = 0.0901 in
+    # Full Width = 0.125 + 6.0 + 0.0901 + 6.0 + 0.125 = 12.3401 in | Height = 9.25 in
     spine = pages * 0.002252 * inch
     bleed = 0.125 * inch
     tw = 6.0 * inch
@@ -757,7 +833,7 @@ def build_cover(pdf_path, pages=80):
         "• How to integrate repressed traits into unshakeable presence",
         "• Why calibrated attention creates natural polarity and intrigue",
         "• How to neutralize covert guilt loops and emotional framing",
-        "• The 10 Shadow Laws & Sovereignty Field Audits"
+        "• The 10 Shadow Laws & Real-World Tactical Playbooks"
     ]
     by = 6.90 * inch
     for ln in blines:
@@ -770,6 +846,6 @@ def build_cover(pdf_path, pages=80):
     cov.drawCentredString(bcx, 3.62 * inch, "PRIMAL PSYCHE")
     cov.save()
 
-build_interior("output/The_Magnetic_Shadow_Paperback_Interior_80p.pdf", 80)
-build_cover("output/The_Magnetic_Shadow_Paperback_Cover_80p.pdf", 80)
-print("Premium Editorial Edition (80 Pages) generated successfully!")
+build_interior("output/The_Magnetic_Shadow_Paperback_Interior_40p.pdf")
+build_cover("output/The_Magnetic_Shadow_Paperback_Cover_40p.pdf", 40)
+print("Clean 40-Page Premium Edition Interior & Cover generated successfully!")
