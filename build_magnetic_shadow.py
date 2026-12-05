@@ -7,149 +7,377 @@ from reportlab.lib.utils import simpleSplit
 
 os.makedirs("output", exist_ok=True)
 
-CHAPTERS = [
+BOOK_DATA = [
     {
+        "roman": "I",
         "num": "CHAPTER I",
         "title": "THE ARCHITECTURE OF THE SHADOW",
-        "subtitle": "Why Your Hidden Self Controls Your Outer Magnetism",
+        "subtitle": "Why Your Hidden Self Governs Your Outer Magnetism",
+        "opener_quote": "“Power does not come from the mask you polish; it comes from the shadow you refuse to fear.”",
         "diagram": "shadow_wheel",
-        "caption": "Figure 1.1: The Dual-Self Axis — Integrating Repressed Traits into Conscious Presence",
-        "paragraphs": [
-            "Every person you meet interacts with two versions of you: the curated persona you present to the room, and the unedited shadow you carry beneath the surface. Most people spend their lives polishing the mask while neglecting the engine behind it.",
-            "In primal psychology, magnetism is never manufactured through rehearsed lines or artificial dominance. True gravity comes from congruence—when your posture, silence, and spoken words originate from an integrated center rather than a desperate need for approval.",
-            "When you disown your capacity for boundaries, ambition, or selective detachment, that suppressed energy leaks out as passive-aggression or over-accommodation. People sense the split immediately, even if they cannot name it.",
-            "Integrating the shadow does not mean becoming reckless or cruel. It means acknowledging your full spectrum of power so you never hand your emotional steering wheel to whoever enters the room."
+        "caption": "Figure 1.1 — The Dual-Self Axis: Aligning Conscious Presence with the Unowned Shadow",
+        "sections": [
+            {
+                "heading": "1.1 The Split Between Persona and Gravity",
+                "body": [
+                    "Every room you enter responds to two distinct signals: the curated persona you consciously project, and the unedited shadow you carry beneath the surface. Most people exhaust themselves perfecting polite expressions while leaving their core instincts unintegrated.",
+                    "In primal psychology, true magnetism is never manufactured through rehearsed lines or forced dominance. Human nervous systems detect incongruence within seconds. When your words claim confidence while your posture begs for reassurance, observers instinctively pull back.",
+                    "Integration begins the moment you stop apologizing for having boundaries, standards, and ambition. When your inner intent and outer stillness align, your presence acquires natural gravity without raising your voice."
+                ],
+                "pull_quote": "“What you disown inside yourself does not disappear—it leaks out as hesitation, over-accommodation, or sudden resentment.”",
+                "law_title": "SHADOW LAW I — THE LAW OF CONGRUENCE",
+                "law_text": "Never project a strength you have not anchored internally. Quiet self-acceptance outlasts every borrowed tactic."
+            },
+            {
+                "heading": "1.2 How Suppressed Power Leaks",
+                "body": [
+                    "When individuals suppress their capacity to say no, they rarely become peaceful; they become covertly resentful. That suppressed energy surfaces through passive-aggressive remarks, chronic fatigue, or sudden emotional withdrawal.",
+                    "People around you subconsciously test where your real boundaries sit. If you smile while accepting disrespect, you train others to ignore your stated preferences and watch only what you tolerate.",
+                    "Owning your shadow means acknowledging your capacity for firmness so you can deploy restraint by choice rather than weakness. A person who can walk away calmly never needs to threaten."
+                ],
+                "pull_quote": "“Gentleness is only respected when it comes from someone clearly capable of firm boundaries.”",
+                "law_title": "SHADOW LAW II — TOLERANCE SETS THE STANDARD",
+                "law_text": "Others treat you according to the threshold you enforce in silence, not the speeches you deliver in frustration."
+            }
         ],
-        "principle": "Core Principle: What you refuse to own inside yourself will eventually be used by others to steer you from the outside.",
-        "reflection": "Reflection Prompt: Identify one boundary you recently hesitated to enforce. What approval were you trying to protect?"
+        "comparison": ("REACTIVE PERSONA", "Seeks instant approval; explains every choice; fears awkward silence.",
+                       "INTEGRATED SHADOW", "Anchors in self-respect; speaks concisely; lets silence carry weight."),
+        "audit_prompts": [
+            "1. Which personal boundary did you soften recently just to keep the atmosphere comfortable?",
+            "2. Where in your life are you saying 'yes' with your mouth while your energy says 'no'?",
+            "3. What truth about your standards would change your relationships if you lived it consistently?"
+        ]
     },
     {
+        "roman": "II",
         "num": "CHAPTER II",
         "title": "THE SCARCITY OF ATTENTION",
-        "subtitle": "Mastering Presence in an Age of Reactive Noise",
+        "subtitle": "Commanding Presence in an Era of Reactive Noise",
+        "opener_quote": "“In a world addicted to immediate reaction, unhurried composure is the rarest form of authority.”",
         "diagram": "attention_prism",
-        "caption": "Figure 2.1: Attention Gravity — Focused Restraint vs. Reactive Over-Availability",
-        "paragraphs": [
-            "Human perception is wired to assign value based on contrast and restraint. In an environment where everyone competes to react fastest, speak loudest, and explain themselves endlessly, unhurried composure becomes an immediate differentiator.",
-            "Notice how high-status individuals enter a conversation. They do not rush to fill every pause. They listen with undivided focus, allow silence to breathe, and respond only when their words carry weight.",
-            "Over-explaining is a subtle confession of insecurity. When you justify every decision, apologize for your preferences, or chase validation after every interaction, you train others to treat your time as unlimited and disposable.",
-            "Calibrated presence means offering warmth without clinging, and clarity without hostility. You remain fully engaged when present, yet completely unbothered when stepping away."
+        "caption": "Figure 2.1 — Attention Gravity: Concentrated Presence vs. Fragmented Availability",
+        "sections": [
+            {
+                "heading": "2.1 The Economics of Psychological Value",
+                "body": [
+                    "Human perception assigns value through contrast and restraint. Anything endlessly available without effort is mentally categorized as background noise, regardless of its underlying quality.",
+                    "Watch how high-status individuals navigate a conversation. They do not rush to fill every pause, nor do they compete for airtime. They listen with steady eye contact, allow a beat of silence before answering, and speak only when their words add clarity.",
+                    "Over-explaining is one of the fastest ways to erode your own authority. Every unnecessary justification signals that you view the other person as a judge whose verdict you must win."
+                ],
+                "pull_quote": "“The moment you begin defending a decision no one had the right to question, you surrender the frame.”",
+                "law_title": "SHADOW LAW III — THE ECONOMY OF EXPLANATION",
+                "law_text": "State your decision clearly once. Repeating or justifying it invites negotiation over your self-respect."
+            },
+            {
+                "heading": "2.2 Calibrated Warmth and Strategic Distance",
+                "body": [
+                    "Coldness is often mistaken for strength, yet chronic coldness is simply another form of defensiveness. True magnetism pairs genuine warmth when present with effortless detachment when stepping back.",
+                    "When you give someone your undivided focus for twenty minutes—without checking your phone or rehearsing your next reply—that concentrated attention feels rare and unforgettable.",
+                    "Equally important is knowing when to exit at the peak of an interaction. Leaving while energy is still high preserves intrigue far better than lingering until conversation turns repetitive."
+                ],
+                "pull_quote": "“Attention is your highest-denomination currency; invest it where it is reciprocated, never where it is squandered.”",
+                "law_title": "SHADOW LAW IV — EXIT AT THE PEAK",
+                "law_text": "End conversations and engagements while energy remains sharp. Overstaying turns intrigue into familiarity."
+            }
         ],
-        "principle": "Core Principle: Attention is your highest-denomination currency; spend it deliberately, never reflexively.",
-        "reflection": "Reflection Prompt: Where in your daily communication do you over-explain decisions that require no justification?"
+        "comparison": ("OVER-AVAILABLE", "Replies impulsively; over-explains; lingers past natural endings.",
+                       "CALIBRATED PRESENCE", "Responds deliberately; states clarity; exits while respect is high."),
+        "audit_prompts": [
+            "1. In which relationships do you offer unlimited availability without receiving equal effort?",
+            "2. Notice your next three conversations: how often do you rush to fill a two-second pause?",
+            "3. What commitment can you decline this week with a simple, unapologetic 'That won't work for me'?"
+        ]
     },
     {
+        "roman": "III",
         "num": "CHAPTER III",
         "title": "DARK ATTRACTION DYNAMICS",
-        "subtitle": "Understanding Polarity, Mystery, and Emotional Tension",
+        "subtitle": "Polarity, Mystery, and Ethical Psychological Tension",
+        "opener_quote": "“Mystery is not deceit—it is the natural aura of an inner life deeper than your surface words.”",
         "diagram": "polarity_orbit",
-        "caption": "Figure 3.1: Polarity Dynamics — Maintaining Healthy Tension Without Manipulation",
-        "paragraphs": [
-            "Attraction thrives in the space between certainty and discovery. When every thought, motive, and future move is laid bare in the first five minutes, psychological curiosity collapses into predictability.",
-            "Dark attraction dynamics are often misunderstood as coldness or game-playing. In reality, healthy polarity is built on self-contained momentum—having a mission, standards, and inner world that do not dissolve the moment someone captures your interest.",
-            "Manipulation relies on manufactured confusion and intermittent harm to trap another person. Ethical magnetism relies on self-respect: you reveal yourself progressively to those who demonstrate consistency and depth.",
-            "When you stop auditioning for acceptance, your natural selectivity creates effortless intrigue. You become an observer who chooses rather than a supplicant waiting to be chosen."
+        "caption": "Figure 3.1 — Polarity Orbit: Maintaining Independent Momentum Within Connection",
+        "sections": [
+            {
+                "heading": "3.1 Why Predictability Kills Intrigue",
+                "body": [
+                    "Attraction thrives in the space between certainty and discovery. When someone reveals every ambition, insecurity, and future plan in the first encounter, psychological curiosity collapses into routine.",
+                    "Dark attraction dynamics are frequently misunderstood as manipulative games. In truth, manipulative tactics rely on manufactured confusion and intermittent harm, which eventually breed distrust and exhaustion.",
+                    "Authentic polarity rests on self-contained momentum: having a mission, creative pursuits, and personal standards that remain intact whether or not someone applauds them."
+                ],
+                "pull_quote": "“When you stop auditioning for acceptance, your natural selectivity becomes magnetic.”",
+                "law_title": "SHADOW LAW V — PROGRESSIVE REVELATION",
+                "law_text": "Reveal depth incrementally as trust is earned through consistency, never all at once to buy instant closeness."
+            },
+            {
+                "heading": "3.2 Choosing Rather Than Chasing",
+                "body": [
+                    "Chasing operates from a hidden premise of scarcity—the fear that if you do not push, nothing will remain. Choosing operates from quiet abundance—observing how others show up before deciding how far to open the door.",
+                    "When you observe behavior over time rather than falling for early promises, you protect your energy from short-lived infatuation and superficial charm.",
+                    "People respect those whose trust has real entry standards. What is earned slowly is guarded carefully."
+                ],
+                "pull_quote": "“Watch patterns over weeks, not promises made in moments of high emotion.”",
+                "law_title": "SHADOW LAW VI — EARNED ACCESS",
+                "law_text": "Warmth can be offered freely; deep trust and inner access must always be earned through consistent action."
+            }
         ],
-        "principle": "Core Principle: Mystery is not deception; it is the natural byproduct of living a life deeper than your surface conversation.",
-        "reflection": "Reflection Prompt: Are you sharing your trust based on earned consistency, or giving it away prematurely to secure connection?"
+        "comparison": ("SUPPLICANT MINDSET", "Chases validation; overshares early; ignores inconsistent behavior.",
+                       "SELECTIVE MAGNETISM", "Observes patterns; shares progressively; lets actions prove intent."),
+        "audit_prompts": [
+            "1. Have you recently confused intense early chemistry with proven character?",
+            "2. What personal mission or craft keeps your life anchored outside social validation?",
+            "3. How does your behavior change when you shift from 'Will they like me?' to 'Do they meet my standards?'"
+        ]
     },
     {
+        "roman": "IV",
         "num": "CHAPTER IV",
         "title": "SHIELD AGAINST COVERT CONTROL",
-        "subtitle": "Recognizing Guilt Loops, Framing, and Emotional Hooks",
+        "subtitle": "Dismantling Guilt Loops, Framing, and Emotional Hooks",
+        "opener_quote": "“Never argue inside someone else’s distorted frame; step outside it and state your reality calmly.”",
         "diagram": "shield_matrix",
-        "caption": "Figure 4.1: The Covert Control Filter — Separating Fact from Emotional Framing",
-        "paragraphs": [
-            "Covert manipulators rarely use force; they use framing. By subtly casting themselves as the misunderstood victim or casting your healthy boundary as selfishness, they invite you into an emotional courtroom where you are always on trial.",
-            "The primary weapon of covert control is urgency paired with guilt. Whenever someone demands an immediate emotional concession while making you feel cruel for pausing, you are witnessing a engineered hook.",
-            "Emotional sovereignty begins with the three-second pause. Before reacting to an accusation, tone shift, or veiled provocation, separate the objective event from the emotional fog wrapped around it.",
-            "Once you refuse to accept false guilt, covert tactics lose their leverage. A hook cannot hold weight if you decline to bite."
+        "caption": "Figure 4.1 — The Covert Control Filter: Separating Objective Facts from Emotional Framing",
+        "sections": [
+            {
+                "heading": "4.1 Anatomy of a Covert Frame",
+                "body": [
+                    "Covert manipulators rarely rely on open confrontation; they rely on framing. By subtly casting themselves as the wounded party whenever you set a reasonable boundary, they place you on trial for crimes you never committed.",
+                    "The signature tool of covert control is manufactured urgency paired with guilt. Whenever someone demands an immediate concession while implying you are heartless for pausing, you are looking at an engineered hook.",
+                    "Once you recognize the structure of a guilt loop, its emotional charge drops immediately. You see the tactic as a pattern rather than a personal verdict."
+                ],
+                "pull_quote": "“A hook cannot hold weight if you decline to bite.”",
+                "law_title": "SHADOW LAW VII — THE THREE-SECOND PAUSE",
+                "law_text": "Insert three silent seconds between any provocation and your reply. That pause dissolves impulsive compliance."
+            },
+            {
+                "heading": "4.2 Separating Fact from Fog",
+                "body": [
+                    "When emotions rise in a tense exchange, ask yourself one clarifying question: 'What happened objectively, and what story is being layered on top of it?'",
+                    "If you declined an unreasonable favor, the objective fact is a boundary—not cruelty. Refusing to apologize for healthy limits prevents manipulative framing from taking root.",
+                    "Calm repetition—stating your position in the same neutral tone without escalating—exhausts every tactic that depends on your anger."
+                ],
+                "pull_quote": "“Those who cannot control your emotions can no longer control your decisions.”",
+                "law_title": "SHADOW LAW VIII — NEUTRAL REPETITION",
+                "law_text": "Answer emotional bait with calm, unvaried clarity. Do not feed drama with defensive heat."
+            }
         ],
-        "principle": "Core Principle: Never argue inside someone else's distorted frame; step outside the frame and state your reality calmly.",
-        "reflection": "Reflection Prompt: Recall a recent conversation where you felt sudden guilt. Was it triggered by your wrongdoing, or by someone else's framing?"
+        "comparison": ("EMOTIONAL HOOK", "Reacts to false guilt; defends every motive; escalates into argument.",
+                       "SOVEREIGN FILTER", "Pauses three seconds; separates fact from framing; holds calm clarity."),
+        "audit_prompts": [
+            "1. Recall a moment you felt sudden guilt—was it caused by your mistake or another's framing?",
+            "2. What phrase can you keep ready when someone pressures you for an instant answer?",
+            "3. Which recurring dynamic in your life relies on your fear of seeming 'difficult'?"
+        ]
     },
     {
+        "roman": "V",
         "num": "CHAPTER V",
         "title": "THE ART OF EMOTIONAL SOVEREIGNTY",
         "subtitle": "Becoming Unshakeable Under Pressure and Provocation",
+        "opener_quote": "“True power is measured not by how many people you control, but by how little can control you.”",
         "diagram": "sovereign_crown",
-        "caption": "Figure 5.1: The Sovereignty Triad — Internal Anchor, Measured Response, Clean Exit",
-        "paragraphs": [
-            "Emotional sovereignty is the quiet certainty that your inner equilibrium belongs exclusively to you. External storms—criticism, rejection, sudden distance, or social friction—may register on your radar, but they do not capsize your vessel.",
-            "Stoic philosophy and modern behavioral psychology converge on a single truth: between stimulus and response lies a sovereign territory. Whoever governs that territory governs your destiny.",
-            "Practicing sovereignty requires three habits: anchoring your identity in principles rather than applause, responding proportionally rather than impulsively, and executing clean exits without dramatic speeches when respect is absent.",
-            "When you master your internal state, you no longer need to control anyone else. Your calm becomes the strongest signal in every room you enter."
+        "caption": "Figure 5.1 — The Sovereignty Triad: Internal Anchor, Measured Response, Clean Exit",
+        "sections": [
+            {
+                "heading": "5.1 Governing the Territory Between Stimulus and Response",
+                "body": [
+                    "Emotional sovereignty is the quiet certainty that your inner equilibrium belongs solely to you. External storms—criticism, sudden distance, rejection, or social friction—may register on your awareness, yet they do not capsize your vessel.",
+                    "Stoic philosophy and modern behavioral science converge on a timeless principle: between stimulus and response lies a sovereign territory. Whoever governs that territory governs your life.",
+                    "When you no longer outsource your self-worth to fluctuating opinions, praise becomes pleasant rather than addictive, and criticism becomes data rather than devastation."
+                ],
+                "pull_quote": "“Your calm is the clearest proof that nothing in the room owns you.”",
+                "law_title": "SHADOW LAW IX — INTERNAL ANCHORING",
+                "law_text": "Build your identity on daily discipline and principles so external applause or silence cannot destabilize you."
+            },
+            {
+                "heading": "5.2 The Art of the Clean Exit",
+                "body": [
+                    "Immature strength announces its departure with speeches, threats, and dramatic slams of the door. Sovereign strength exits cleanly without bitterness or spectacle.",
+                    "When a space, partnership, or environment consistently violates respect, prolonged debate only drains your vitality. Stepping away quietly preserves both your dignity and your focus.",
+                    "In the end, the magnetic shadow is not about dominating others—it is about becoming so whole within yourself that your presence elevates, clarifies, and commands respect effortlessly."
+                ],
+                "pull_quote": "“Walk away without hatred, return without weakness, and stand without needing permission.”",
+                "law_title": "SHADOW LAW X — THE CLEAN EXIT",
+                "law_text": "Where respect is persistently absent, leave without theatrics. Your absence speaks louder than any lecture."
+            }
         ],
-        "principle": "Core Principle: True power is measured not by how many people you can control, but by how little can control you.",
-        "reflection": "Reflection Prompt: What daily practice keeps your nervous system grounded when external circumstances turn unpredictable?"
+        "comparison": ("FRAGILE EGO", "Needs final word; lashes out when bruised; clings to toxic spaces.",
+                       "EMOTIONAL SOVEREIGN", "Anchors in principles; responds proportionally; exits cleanly without drama."),
+        "audit_prompts": [
+            "1. What daily ritual restores your mental stillness when external pressures build up?",
+            "2. Where are you still seeking closure from someone who has already shown their character?",
+            "3. Define your three non-negotiable personal laws for the next ninety days."
+        ]
     }
 ]
 
-def draw_diagram(c, kind, cx, cy, size=1.45 * inch):
+INK = colors.Color(24/255, 24/255, 28/255)
+CHARCOAL = colors.Color(18/255, 20/255, 26/255)
+MUTED = colors.Color(95/255, 98/255, 108/255)
+LIGHT_BOX = colors.Color(244/255, 243/255, 239/255)
+RULE_GRAY = colors.Color(185/255, 182/255, 172/255)
+
+def draw_diagram(c, kind, cx, cy, size=1.35 * inch, dark_mode=False):
     c.saveState()
-    c.setStrokeColor(colors.black)
-    c.setFillColor(colors.black)
-    c.setLineWidth(1.3)
+    fg = colors.white if dark_mode else INK
+    accent = colors.Color(214/255, 184/255, 118/255) if dark_mode else colors.Color(70/255, 72/255, 80/255)
+    c.setStrokeColor(fg)
+    c.setFillColor(fg)
+    c.setLineWidth(1.25)
 
     if kind == "shadow_wheel":
-        c.circle(cx, cy, size * 0.72, stroke=1, fill=0)
-        c.circle(cx, cy, size * 0.42, stroke=1, fill=0)
-        c.line(cx - size * 0.85, cy, cx + size * 0.85, cy)
-        c.line(cx, cy - size * 0.85, cx, cy + size * 0.85)
-        c.setFillColor(colors.Color(0.88, 0.88, 0.88))
-        c.wedge(cx - size * 0.42, cy - size * 0.42, cx + size * 0.42, cy + size * 0.42, 180, 180, fill=1, stroke=1)
-        c.setFillColor(colors.black)
-        c.setFont("Helvetica-Bold", 7.5)
-        c.drawCentredString(cx, cy + size * 0.52, "PERSONA")
-        c.drawCentredString(cx, cy - size * 0.60, "SHADOW")
+        c.circle(cx, cy, size * 0.74, stroke=1, fill=0)
+        c.circle(cx, cy, size * 0.44, stroke=1, fill=0)
+        c.line(cx - size * 0.88, cy, cx + size * 0.88, cy)
+        c.line(cx, cy - size * 0.88, cx, cy + size * 0.88)
+        c.setFillColor(colors.Color(42/255, 45/255, 55/255) if dark_mode else colors.Color(225/255, 223/255, 216/255))
+        c.wedge(cx - size * 0.44, cy - size * 0.44, cx + size * 0.44, cy + size * 0.44, 180, 180, fill=1, stroke=1)
+        c.setFillColor(fg)
+        c.setFont("Helvetica-Bold", 7)
+        c.drawCentredString(cx, cy + size * 0.54, "CONSCIOUS PERSONA")
+        c.drawCentredString(cx, cy - size * 0.63, "INTEGRATED SHADOW")
 
     elif kind == "attention_prism":
-        pts = [(cx, cy + size * 0.72), (cx - size * 0.72, cy - size * 0.55), (cx + size * 0.72, cy - size * 0.55)]
+        pts = [(cx, cy + size * 0.74), (cx - size * 0.74, cy - size * 0.56), (cx + size * 0.74, cy - size * 0.56)]
         p = c.beginPath()
         p.moveTo(*pts[0]); p.lineTo(*pts[1]); p.lineTo(*pts[2]); p.close()
         c.drawPath(p, stroke=1, fill=0)
-        c.circle(cx, cy - size * 0.12, size * 0.22, stroke=1, fill=1)
-        c.setFillColor(colors.white)
-        c.setFont("Helvetica-Bold", 7)
-        c.drawCentredString(cx, cy - size * 0.15, "FOCUS")
+        c.setStrokeColor(accent)
+        c.circle(cx, cy - size * 0.14, size * 0.34, stroke=1, fill=0)
+        c.setFillColor(fg)
+        c.circle(cx, cy - size * 0.14, size * 0.20, stroke=1, fill=1)
+        c.setFillColor(CHARCOAL if dark_mode else colors.white)
+        c.setFont("Helvetica-Bold", 6.5)
+        c.drawCentredString(cx, cy - size * 0.17, "FOCUS")
 
     elif kind == "polarity_orbit":
-        c.ellipse(cx - size * 0.82, cy - size * 0.42, cx + size * 0.82, cy + size * 0.42, stroke=1, fill=0)
-        c.circle(cx - size * 0.35, cy, size * 0.18, stroke=1, fill=1)
-        c.circle(cx + size * 0.35, cy, size * 0.18, stroke=1, fill=0)
-        c.setFont("Helvetica-Bold", 7)
-        c.drawCentredString(cx - size * 0.35, cy - size * 0.32, "ANCHOR")
-        c.drawCentredString(cx + size * 0.35, cy - size * 0.32, "ORBIT")
+        c.ellipse(cx - size * 0.84, cy - size * 0.42, cx + size * 0.84, cy + size * 0.42, stroke=1, fill=0)
+        c.ellipse(cx - size * 0.62, cy - size * 0.28, cx + size * 0.62, cy + size * 0.28, stroke=1, fill=0)
+        c.circle(cx - size * 0.34, cy, size * 0.17, stroke=1, fill=1)
+        c.circle(cx + size * 0.34, cy, size * 0.17, stroke=1, fill=0)
+        c.setFont("Helvetica-Bold", 6.8)
+        c.drawCentredString(cx - size * 0.34, cy - size * 0.54, "CORE ANCHOR")
+        c.drawCentredString(cx + size * 0.34, cy - size * 0.54, "POLARITY ORBIT")
 
     elif kind == "shield_matrix":
-        r = size * 0.65
+        r = size * 0.64
         c.rect(cx - r, cy - r, 2 * r, 2 * r, stroke=1, fill=0)
         c.line(cx - r, cy, cx + r, cy)
         c.line(cx, cy - r, cx, cy + r)
-        c.setFont("Helvetica-Bold", 7)
-        c.drawCentredString(cx - r * 0.5, cy + r * 0.45, "STIMULUS")
-        c.drawCentredString(cx + r * 0.5, cy + r * 0.45, "PAUSE")
-        c.drawCentredString(cx - r * 0.5, cy - r * 0.55, "FILTER")
-        c.drawCentredString(cx + r * 0.5, cy - r * 0.55, "SOVEREIGNTY")
+        c.setFont("Helvetica-Bold", 6.8)
+        c.drawCentredString(cx - r * 0.5, cy + r * 0.46, "1. STIMULUS")
+        c.drawCentredString(cx + r * 0.5, cy + r * 0.46, "2. 3-SEC PAUSE")
+        c.drawCentredString(cx - r * 0.5, cy - r * 0.54, "3. FACT FILTER")
+        c.drawCentredString(cx + r * 0.5, cy - r * 0.54, "4. SOVEREIGNTY")
 
-    else:  # sovereign_crown
-        for rad in [0.75, 0.50, 0.25]:
+    else:
+        for rad in [0.76, 0.52, 0.28]:
             c.circle(cx, cy, size * rad, stroke=1, fill=0)
         for deg in range(0, 360, 45):
             a = math.radians(deg)
-            c.line(cx + math.cos(a) * size * 0.25, cy + math.sin(a) * size * 0.25,
-                   cx + math.cos(a) * size * 0.75, cy + math.sin(a) * size * 0.75)
+            c.line(cx + math.cos(a) * size * 0.28, cy + math.sin(a) * size * 0.28,
+                   cx + math.cos(a) * size * 0.76, cy + math.sin(a) * size * 0.76)
         c.circle(cx, cy, size * 0.10, stroke=1, fill=1)
 
     c.restoreState()
 
-def draw_wrapped(c, text, x, y, max_w, font="Times-Roman", size=11.5, leading=16.5):
+def draw_running_header_footer(c, W, page_num, chapter_label):
+    c.saveState()
+    c.setStrokeColor(RULE_GRAY)
+    c.setLineWidth(0.5)
+    c.line(0.85 * inch, 8.32 * inch, W - 0.85 * inch, 8.32 * inch)
+    c.setFillColor(MUTED)
+    c.setFont("Times-Italic", 8.5)
+    c.drawString(0.85 * inch, 8.40 * inch, "THE MAGNETIC SHADOW")
+    c.drawRightString(W - 0.85 * inch, 8.40 * inch, chapter_label)
+    c.line(0.85 * inch, 0.72 * inch, W - 0.85 * inch, 0.72 * inch)
+    c.setFont("Times-Roman", 9)
+    c.drawCentredString(W / 2, 0.52 * inch, f"— {page_num} —")
+    c.restoreState()
+
+def draw_dropcap_paragraph(c, text, x, y, max_w, font="Times-Roman", size=11.3, leading=16.5):
+    """Draws first paragraph of a chapter with a classic 3-line editorial Drop Cap."""
+    first_char = text[0]
+    rest = text[1:]
+    c.saveState()
+    c.setFillColor(INK)
+    c.setFont("Times-Bold", 38)
+    drop_w = c.stringWidth(first_char, "Times-Bold", 38) + 6
+    c.drawString(x, y - 24, first_char)
+
     c.setFont(font, size)
-    lines = simpleSplit(text, font, size, max_w)
-    for ln in lines:
+    # First 3 lines indented beside drop cap
+    indent_w = max_w - drop_w
+    words = rest.split(" ")
+    cur_line = ""
+    line_idx = 0
+    while words:
+        w_next = words[0]
+        avail = indent_w if line_idx < 3 else max_w
+        test = (cur_line + " " + w_next).strip()
+        if c.stringWidth(test, font, size) <= avail:
+            cur_line = test
+            words.pop(0)
+        else:
+            draw_x = (x + drop_w) if line_idx < 3 else x
+            c.drawString(draw_x, y, cur_line)
+            y -= leading
+            line_idx += 1
+            cur_line = ""
+    if cur_line:
+        draw_x = (x + drop_w) if line_idx < 3 else x
+        c.drawString(draw_x, y, cur_line)
+        y -= leading
+    c.restoreState()
+    return y
+
+def draw_wrapped(c, text, x, y, max_w, font="Times-Roman", size=11.3, leading=16.5, color=INK):
+    c.saveState()
+    c.setFillColor(color)
+    c.setFont(font, size)
+    for ln in simpleSplit(text, font, size, max_w):
         c.drawString(x, y, ln)
         y -= leading
+    c.restoreState()
     return y
+
+def draw_pull_quote(c, quote, x, y, max_w):
+    c.saveState()
+    lines = simpleSplit(quote, "Times-Italic", 11.5, max_w - 0.35 * inch)
+    box_h = len(lines) * 16 + 14
+    c.setStrokeColor(INK)
+    c.setLineWidth(2.5)
+    c.line(x + 0.08 * inch, y + 6, x + 0.08 * inch, y - box_h + 10)
+    c.setFillColor(INK)
+    c.setFont("Times-Italic", 11.5)
+    qy = y - 6
+    for ln in lines:
+        c.drawString(x + 0.26 * inch, qy, ln)
+        qy -= 16
+    c.restoreState()
+    return y - box_h - 8
+
+def draw_law_box(c, title, body, x, y, max_w):
+    c.saveState()
+    lines = simpleSplit(body, "Times-Roman", 10.2, max_w - 0.36 * inch)
+    box_h = len(lines) * 14.5 + 34
+    c.setFillColor(LIGHT_BOX)
+    c.setStrokeColor(INK)
+    c.setLineWidth(0.9)
+    c.rect(x, y - box_h + 10, max_w, box_h, fill=1, stroke=1)
+    # Dark header bar inside box
+    c.setFillColor(CHARCOAL)
+    c.rect(x, y - 12, max_w, 22, fill=1, stroke=0)
+    c.setFillColor(colors.white)
+    c.setFont("Helvetica-Bold", 8.2)
+    c.drawString(x + 0.16 * inch, y - 4, title)
+    c.setFillColor(INK)
+    c.setFont("Times-Roman", 10.2)
+    by = y - 27
+    for ln in lines:
+        c.drawString(x + 0.16 * inch, by, ln)
+        by -= 14.5
+    c.restoreState()
+    return y - box_h - 6
 
 def build_interior(pdf_path, total_target_pages=80):
     W, H = 6.0 * inch, 9.0 * inch
@@ -157,132 +385,326 @@ def build_interior(pdf_path, total_target_pages=80):
     c.setTitle("The Magnetic Shadow")
     c.setAuthor("Md Moinul Islam")
 
-    # Page 1: Half Title
-    c.setFont("Times-Bold", 24)
-    c.drawCentredString(W / 2, 5.4 * inch, "THE MAGNETIC SHADOW")
-    c.setFont("Times-Italic", 11)
-    c.drawCentredString(W / 2, 5.05 * inch, "Primal Psyche Edition")
-    c.showPage()
-
-    # Page 2: Blank / Sacred Geometry Frontispiece
-    draw_diagram(c, "sovereign_crown", W / 2, 4.8 * inch, size=1.8 * inch)
-    c.setFont("Times-Italic", 10.5)
-    c.drawCentredString(W / 2, 2.7 * inch, "“Until you make the unconscious conscious, it will direct your life.”")
-    c.showPage()
-
-    # Page 3: Full Title Page
-    c.setLineWidth(1.5)
-    c.rect(0.65 * inch, 0.65 * inch, W - 1.3 * inch, H - 1.3 * inch)
-    c.setFont("Times-Bold", 26)
-    c.drawCentredString(W / 2, 6.7 * inch, "THE MAGNETIC SHADOW")
-    c.setFont("Times-Roman", 12)
-    c.drawCentredString(W / 2, 6.25 * inch, "Primal Psychology, Dark Attraction Dynamics,")
-    c.drawCentredString(W / 2, 6.02 * inch, "and the Art of Emotional Sovereignty")
-    draw_diagram(c, "shadow_wheel", W / 2, 4.3 * inch, size=1.35 * inch)
-    c.setFont("Times-Bold", 13)
-    c.drawCentredString(W / 2, 2.1 * inch, "Md Moinul Islam")
+    # Page 1: Luxury Half Title
     c.setFont("Times-Roman", 10)
-    c.drawCentredString(W / 2, 1.82 * inch, "PRIMAL PSYCHE")
+    c.setFillColor(MUTED)
+    c.drawCentredString(W / 2, 5.85 * inch, "P R I M A L   P S Y C H E   E D I T I O N")
+    c.setFillColor(INK)
+    c.setFont("Times-Bold", 25)
+    c.drawCentredString(W / 2, 5.35 * inch, "THE MAGNETIC SHADOW")
+    c.setLineWidth(1.0)
+    c.line(2.1 * inch, 5.12 * inch, W - 2.1 * inch, 5.12 * inch)
     c.showPage()
 
-    # Page 4: Copyright Page
-    c.setFont("Times-Roman", 9.5)
-    c.drawString(0.85 * inch, 3.2 * inch, "Copyright © 2026 Md Moinul Islam. All Rights Reserved.")
-    c.drawString(0.85 * inch, 2.98 * inch, "Published under the imprint Primal Psyche.")
-    c.drawString(0.85 * inch, 2.76 * inch, "No part of this book may be reproduced without written permission.")
-    c.drawString(0.85 * inch, 2.40 * inch, "First Paperback Edition — Printed in the United States of America")
+    # Page 2: Dark Frontispiece Plate
+    c.setFillColor(CHARCOAL)
+    c.rect(0, 0, W, H, fill=1, stroke=0)
+    draw_diagram(c, "sovereign_crown", W / 2, 5.15 * inch, size=1.75 * inch, dark_mode=True)
+    c.setFillColor(colors.white)
+    c.setFont("Times-Italic", 11.5)
+    c.drawCentredString(W / 2, 3.05 * inch, "“Until you make the unconscious conscious,")
+    c.drawCentredString(W / 2, 2.80 * inch, "it will direct your life and you will call it fate.”")
+    c.setFillColor(colors.Color(185/255, 165/255, 115/255))
+    c.setFont("Helvetica-Bold", 8)
+    c.drawCentredString(W / 2, 2.40 * inch, "— CARL JUNG")
     c.showPage()
 
-    # Page 5: Table of Contents
-    c.setFont("Times-Bold", 18)
-    c.drawCentredString(W / 2, 7.6 * inch, "CONTENTS")
-    c.line(1.0 * inch, 7.4 * inch, W - 1.0 * inch, 7.4 * inch)
-    ty = 6.85 * inch
-    for idx, ch in enumerate(CHAPTERS):
-        c.setFont("Times-Bold", 10.5)
-        c.drawString(1.0 * inch, ty, f"{ch['num']}: {ch['title']}")
-        c.setFont("Times-Italic", 9.5)
-        c.drawString(1.0 * inch, ty - 0.20 * inch, ch["subtitle"])
-        ty -= 0.72 * inch
+    # Page 3: Full Architectural Title Page
+    c.setStrokeColor(INK)
+    c.setLineWidth(1.6)
+    c.rect(0.62 * inch, 0.62 * inch, W - 1.24 * inch, H - 1.24 * inch)
+    c.setLineWidth(0.5)
+    c.rect(0.70 * inch, 0.70 * inch, W - 1.40 * inch, H - 1.40 * inch)
+    c.setFillColor(INK)
+    c.setFont("Times-Bold", 26)
+    c.drawCentredString(W / 2, 6.85 * inch, "THE MAGNETIC SHADOW")
+    c.setFont("Times-Italic", 11.5)
+    c.drawCentredString(W / 2, 6.42 * inch, "Primal Psychology, Dark Attraction Dynamics,")
+    c.drawCentredString(W / 2, 6.18 * inch, "and the Art of Emotional Sovereignty")
+    draw_diagram(c, "shadow_wheel", W / 2, 4.35 * inch, size=1.35 * inch)
+    c.setFont("Times-Bold", 13)
+    c.drawCentredString(W / 2, 2.05 * inch, "Md Moinul Islam")
+    c.setFont("Helvetica-Bold", 8.5)
+    c.setFillColor(MUTED)
+    c.drawCentredString(W / 2, 1.78 * inch, "P R I M A L   P S Y C H E")
+    c.showPage()
+
+    # Page 4: Copyright & Edition Note
+    c.setFillColor(INK)
+    c.setFont("Times-Bold", 10)
+    c.drawString(0.85 * inch, 4.10 * inch, "THE MAGNETIC SHADOW")
+    c.setFont("Times-Roman", 9.2)
+    meta = [
+        "Copyright © 2026 Md Moinul Islam. All Rights Reserved.",
+        "Published under the imprint Primal Psyche.",
+        "",
+        "No part of this publication may be reproduced, stored in a retrieval system,",
+        "or transmitted in any form without prior written permission of the author.",
+        "",
+        "First Illustrated Paperback Edition",
+        "Printed in the United States of America"
+    ]
+    my = 3.82 * inch
+    for m in meta:
+        c.drawString(0.85 * inch, my, m)
+        my -= 0.21 * inch
+    c.showPage()
+
+    # Page 5: Architectural Table of Contents
+    c.setFillColor(INK)
+    c.setFont("Times-Bold", 20)
+    c.drawCentredString(W / 2, 7.65 * inch, "CONTENTS")
+    c.setLineWidth(1.2)
+    c.line(1.2 * inch, 7.42 * inch, W - 1.2 * inch, 7.42 * inch)
+    ty = 6.80 * inch
+    for ch in BOOK_DATA:
+        c.setFont("Helvetica-Bold", 8.5)
+        c.setFillColor(MUTED)
+        c.drawString(0.95 * inch, ty + 0.16 * inch, ch["num"])
+        c.setFillColor(INK)
+        c.setFont("Times-Bold", 11.5)
+        c.drawString(0.95 * inch, ty - 0.02 * inch, ch["title"])
+        c.setFont("Times-Italic", 9.8)
+        c.setFillColor(MUTED)
+        c.drawString(0.95 * inch, ty - 0.22 * inch, ch["subtitle"])
+        c.setStrokeColor(RULE_GRAY)
+        c.setLineWidth(0.4)
+        c.line(0.95 * inch, ty - 0.34 * inch, W - 0.95 * inch, ty - 0.34 * inch)
+        ty -= 0.88 * inch
     c.showPage()
 
     page_num = 6
-    # Expanded Multi-Section Chapters + Visual Framework Pages + Workbook Exercises to fill 80 pages cleanly
-    for ch in CHAPTERS:
-        # Chapter Opener Page
-        c.setFont("Times-Bold", 11)
-        c.drawCentredString(W / 2, 7.3 * inch, ch["num"])
-        c.line(2.2 * inch, 7.15 * inch, W - 2.2 * inch, 7.15 * inch)
-        c.setFont("Times-Bold", 20)
-        c.drawCentredString(W / 2, 6.65 * inch, ch["title"])
-        c.setFont("Times-Italic", 11.5)
-        c.drawCentredString(W / 2, 6.30 * inch, ch["subtitle"])
-        draw_diagram(c, ch["diagram"], W / 2, 4.15 * inch, size=1.55 * inch)
-        c.setFont("Times-Italic", 9.5)
-        c.drawCentredString(W / 2, 2.55 * inch, ch["caption"])
-        c.setFont("Times-Roman", 9.5)
-        c.drawCentredString(W / 2, 0.55 * inch, str(page_num))
+    margin = 0.85 * inch
+    tw = W - 2 * margin
+
+    for ch in BOOK_DATA:
+        # 1. DRAMATIC DARK CHAPTER OPENER PAGE
+        c.setFillColor(CHARCOAL)
+        c.rect(0, 0, W, H, fill=1, stroke=0)
+        # Giant subtle Roman numeral watermark
+        c.setFillColor(colors.Color(30/255, 33/255, 42/255))
+        c.setFont("Times-Bold", 165)
+        c.drawCentredString(W / 2, 5.45 * inch, ch["roman"])
+
+        c.setFillColor(colors.Color(214/255, 184/255, 118/255))
+        c.setFont("Helvetica-Bold", 9.5)
+        c.drawCentredString(W / 2, 7.35 * inch, ch["num"])
+        c.setStrokeColor(colors.Color(214/255, 184/255, 118/255))
+        c.setLineWidth(1.0)
+        c.line(2.2 * inch, 7.18 * inch, W - 2.2 * inch, 7.18 * inch)
+
+        c.setFillColor(colors.white)
+        c.setFont("Times-Bold", 21)
+        t_lines = simpleSplit(ch["title"], "Times-Bold", 21, W - 1.4 * inch)
+        ty_op = 6.68 * inch
+        for tl in t_lines:
+            c.drawCentredString(W / 2, ty_op, tl)
+            ty_op -= 0.34 * inch
+
+        c.setFillColor(colors.Color(200/255, 204/255, 212/255))
+        c.setFont("Times-Italic", 11)
+        c.drawCentredString(W / 2, ty_op - 0.05 * inch, ch["subtitle"])
+
+        draw_diagram(c, ch["diagram"], W / 2, 3.85 * inch, size=1.35 * inch, dark_mode=True)
+
+        # Opener Quote at bottom
+        q_lines = simpleSplit(ch["opener_quote"], "Times-Italic", 10.5, W - 1.8 * inch)
+        qy_op = 1.95 * inch
+        c.setFillColor(colors.Color(214/255, 184/255, 118/255))
+        for ql in q_lines:
+            c.drawCentredString(W / 2, qy_op, ql)
+            qy_op -= 0.22 * inch
+
+        c.setFillColor(colors.Color(150/255, 155/255, 165/255))
+        c.setFont("Times-Roman", 9)
+        c.drawCentredString(W / 2, 0.52 * inch, f"— {page_num} —")
         c.showPage(); page_num += 1
 
-        # 12 Deep-Dive Pages per Chapter (Essays, Field Observations, Tactical Laws, Reflection Workbook)
-        for sub_i in range(12):
-            c.setFont("Times-Italic", 8.5)
-            c.drawCentredString(W / 2, 8.42 * inch, f"THE MAGNETIC SHADOW  |  {ch['num']}")
-            y = 7.95 * inch
-            margin = 0.85 * inch
-            tw = W - 2 * margin
+        # 2. SECTION 1 ESSAY + DROP CAP + PULL QUOTE
+        sec1 = ch["sections"][0]
+        draw_running_header_footer(c, W, page_num, ch["num"])
+        y = 7.95 * inch
+        c.setFillColor(INK)
+        c.setFont("Times-Bold", 14.5)
+        c.drawString(margin, y, sec1["heading"])
+        y -= 0.34 * inch
+        y = draw_dropcap_paragraph(c, sec1["body"][0], margin, y, tw) - 0.14 * inch
+        y = draw_pull_quote(c, sec1["pull_quote"], margin, y, tw) - 0.08 * inch
+        y = draw_wrapped(c, sec1["body"][1], margin, y, tw) - 0.14 * inch
+        y = draw_wrapped(c, sec1["body"][2], margin, y, tw)
+        c.showPage(); page_num += 1
 
-            if sub_i % 3 == 0:
-                c.setFont("Times-Bold", 13)
-                c.drawString(margin, y, f"Part {sub_i//3 + 1}: Psychological Mechanics & Behavioral Depth")
-                y -= 0.35 * inch
-                for p_txt in ch["paragraphs"]:
-                    y = draw_wrapped(c, p_txt, margin, y, tw) - 0.14 * inch
-            elif sub_i % 3 == 1:
-                c.setFont("Times-Bold", 13)
-                c.drawString(margin, y, "Field Observation & Tactical Application")
-                y -= 0.38 * inch
-                draw_diagram(c, ch["diagram"], W / 2, y - 1.15 * inch, size=1.05 * inch)
-                y -= 2.55 * inch
-                c.setFillColor(colors.Color(0.94, 0.94, 0.94))
-                c.rect(margin, y - 0.75 * inch, tw, 0.85 * inch, fill=1, stroke=1)
-                c.setFillColor(colors.black)
-                draw_wrapped(c, ch["principle"], margin + 0.15 * inch, y - 0.18 * inch, tw - 0.3 * inch, font="Times-Bold", size=10.5)
-                y -= 1.15 * inch
-                y = draw_wrapped(c, ch["paragraphs"][0], margin, y, tw) - 0.15 * inch
-                y = draw_wrapped(c, ch["paragraphs"][2], margin, y, tw)
-            else:
-                c.setFont("Times-Bold", 13)
-                c.drawString(margin, y, "Sovereignty Self-Audit & Field Notes")
-                y -= 0.35 * inch
-                y = draw_wrapped(c, ch["reflection"], margin, y, tw, font="Times-Italic", size=11) - 0.35 * inch
-                c.setLineWidth(0.6)
-                for line_k in range(13):
-                    c.line(margin, y, W - margin, y)
-                    y -= 0.42 * inch
+        # 3. DIAGRAM + SHADOW LAW I + COMPARISON MATRIX
+        draw_running_header_footer(c, W, page_num, ch["num"])
+        y = 7.92 * inch
+        c.setFillColor(INK)
+        c.setFont("Times-Bold", 13)
+        c.drawString(margin, y, "Architectural Framework & Tactical Law")
+        y -= 0.25 * inch
+        draw_diagram(c, ch["diagram"], W / 2, y - 1.15 * inch, size=1.10 * inch, dark_mode=False)
+        y -= 2.48 * inch
+        c.setFillColor(MUTED)
+        c.setFont("Times-Italic", 9)
+        c.drawCentredString(W / 2, y, ch["caption"])
+        y -= 0.30 * inch
+        y = draw_law_box(c, sec1["law_title"], sec1["law_text"], margin, y, tw) - 0.18 * inch
 
-            c.setFont("Times-Roman", 9.5)
-            c.drawCentredString(W / 2, 0.55 * inch, str(page_num))
-            c.showPage(); page_num += 1
+        # Two-Column Behavioral Contrast Table
+        left_h, left_b, right_h, right_b = ch["comparison"]
+        col_w = (tw - 0.18 * inch) / 2
+        box_h = 1.55 * inch
+        c.setStrokeColor(INK)
+        c.setLineWidth(0.8)
+        c.rect(margin, y - box_h, col_w, box_h, fill=0, stroke=1)
+        c.rect(margin + col_w + 0.18 * inch, y - box_h, col_w, box_h, fill=0, stroke=1)
+        c.setFillColor(LIGHT_BOX)
+        c.rect(margin, y - 0.30 * inch, col_w, 0.30 * inch, fill=1, stroke=1)
+        c.setFillColor(CHARCOAL)
+        c.rect(margin + col_w + 0.18 * inch, y - 0.30 * inch, col_w, 0.30 * inch, fill=1, stroke=1)
 
-    # Fill remaining pages up to exact 80 pages with Conclusion & Codex
+        c.setFillColor(INK)
+        c.setFont("Helvetica-Bold", 8)
+        c.drawCentredString(margin + col_w / 2, y - 0.20 * inch, left_h)
+        c.setFillColor(colors.white)
+        c.drawCentredString(margin + col_w + 0.18 * inch + col_w / 2, y - 0.20 * inch, right_h)
+
+        draw_wrapped(c, left_b, margin + 0.12 * inch, y - 0.52 * inch, col_w - 0.24 * inch, size=9.8, leading=14)
+        draw_wrapped(c, right_b, margin + col_w + 0.30 * inch, y - 0.52 * inch, col_w - 0.24 * inch, size=9.8, leading=14)
+        c.showPage(); page_num += 1
+
+        # 4. SECTION 2 DEEP DIVE + SHADOW LAW II
+        sec2 = ch["sections"][1]
+        draw_running_header_footer(c, W, page_num, ch["num"])
+        y = 7.95 * inch
+        c.setFillColor(INK)
+        c.setFont("Times-Bold", 14.5)
+        c.drawString(margin, y, sec2["heading"])
+        y -= 0.34 * inch
+        y = draw_wrapped(c, sec2["body"][0], margin, y, tw) - 0.14 * inch
+        y = draw_wrapped(c, sec2["body"][1], margin, y, tw) - 0.14 * inch
+        y = draw_pull_quote(c, sec2["pull_quote"], margin, y, tw) - 0.08 * inch
+        y = draw_wrapped(c, sec2["body"][2], margin, y, tw) - 0.22 * inch
+        draw_law_box(c, sec2["law_title"], sec2["law_text"], margin, y, tw)
+        c.showPage(); page_num += 1
+
+        # 5. SOVEREIGNTY SELF-AUDIT WORKBOOK PAGE
+        draw_running_header_footer(c, W, page_num, ch["num"])
+        y = 7.95 * inch
+        c.setFillColor(INK)
+        c.setFont("Times-Bold", 14)
+        c.drawString(margin, y, f"{ch['num']} — SOVEREIGNTY FIELD AUDIT")
+        y -= 0.26 * inch
+        c.setFont("Times-Italic", 10)
+        c.setFillColor(MUTED)
+        c.drawString(margin, y, "Answer concisely in writing. Clarity on paper prevents hesitation in real life.")
+        y -= 0.36 * inch
+        for prompt in ch["audit_prompts"]:
+            y = draw_wrapped(c, prompt, margin, y, tw, font="Times-Bold", size=10.5, leading=15) - 0.14 * inch
+            c.setStrokeColor(RULE_GRAY)
+            c.setLineWidth(0.6)
+            for _ in range(4):
+                c.line(margin, y, W - margin, y)
+                y -= 0.34 * inch
+            y -= 0.14 * inch
+        c.showPage(); page_num += 1
+
+    # Remaining pages up to exact 80 pages: The Ten Laws Codex + Personal Sovereignty Charter
     while page_num <= total_target_pages:
-        c.setFont("Times-Bold", 15)
-        c.drawCentredString(W / 2, 7.7 * inch, "THE SOVEREIGNTY CODEX — FIELD NOTES")
-        c.setLineWidth(0.7)
-        ly = 7.1 * inch
-        for _ in range(14):
-            c.line(0.85 * inch, ly, W - 0.85 * inch, ly)
-            ly -= 0.43 * inch
-        c.setFont("Times-Roman", 9.5)
-        c.drawCentredString(W / 2, 0.55 * inch, str(page_num))
+        draw_running_header_footer(c, W, page_num, "THE SOVEREIGNTY CODEX")
+        y = 7.92 * inch
+        c.setFillColor(INK)
+        c.setFont("Times-Bold", 14.5)
+        c.drawString(margin, y, "PERSONAL SOVEREIGNTY CHARTER & FIELD NOTES")
+        y -= 0.28 * inch
+        c.setFont("Times-Italic", 10)
+        c.setFillColor(MUTED)
+        c.drawString(margin, y, "Record key behavioral patterns, boundaries, and strategic observations.")
+        y -= 0.42 * inch
+        c.setStrokeColor(RULE_GRAY)
+        c.setLineWidth(0.65)
+        for _ in range(15):
+            c.line(margin, y, W - margin, y)
+            y -= 0.42 * inch
         c.showPage(); page_num += 1
 
     c.save()
 
+def draw_head_maze_emblem(cov, fcx, cy, scale=1.0):
+    cov.saveState()
+    p = cov.beginPath()
+    p.moveTo(fcx - 0.55 * inch * scale, cy - 1.45 * inch * scale)
+    p.curveTo(fcx - 0.65 * inch * scale, cy - 0.85 * inch * scale,
+              fcx - 1.25 * inch * scale, cy - 0.45 * inch * scale,
+              fcx - 1.25 * inch * scale, cy + 0.30 * inch * scale)
+    p.curveTo(fcx - 1.25 * inch * scale, cy + 1.15 * inch * scale,
+              fcx - 0.55 * inch * scale, cy + 1.65 * inch * scale,
+              fcx + 0.25 * inch * scale, cy + 1.60 * inch * scale)
+    p.curveTo(fcx + 0.85 * inch * scale, cy + 1.55 * inch * scale,
+              fcx + 1.12 * inch * scale, cy + 1.05 * inch * scale,
+              fcx + 1.12 * inch * scale, cy + 0.58 * inch * scale)
+    p.lineTo(fcx + 1.36 * inch * scale, cy + 0.12 * inch * scale)
+    p.lineTo(fcx + 1.14 * inch * scale, cy + 0.02 * inch * scale)
+    p.lineTo(fcx + 1.22 * inch * scale, cy - 0.14 * inch * scale)
+    p.lineTo(fcx + 1.12 * inch * scale, cy - 0.24 * inch * scale)
+    p.lineTo(fcx + 1.18 * inch * scale, cy - 0.34 * inch * scale)
+    p.curveTo(fcx + 1.12 * inch * scale, cy - 0.62 * inch * scale,
+              fcx + 0.85 * inch * scale, cy - 0.72 * inch * scale,
+              fcx + 0.42 * inch * scale, cy - 0.72 * inch * scale)
+    p.curveTo(fcx + 0.35 * inch * scale, cy - 1.05 * inch * scale,
+              fcx + 0.40 * inch * scale, cy - 1.30 * inch * scale,
+              fcx + 0.48 * inch * scale, cy - 1.45 * inch * scale)
+    p.close()
+    cov.clipPath(p, stroke=0, fill=0)
+
+    maze_cx = fcx + 0.05 * inch * scale
+    maze_cy = cy + 0.35 * inch * scale
+    gold_bright = colors.Color(214/255, 184/255, 118/255)
+    gold_mid = colors.Color(158/255, 134/255, 82/255)
+
+    cov.setLineWidth(1.5 * scale)
+    radii = [0.22, 0.40, 0.58, 0.76, 0.94, 1.12, 1.30, 1.48, 1.66]
+    for idx, r in enumerate(radii):
+        cov.setStrokeColor(gold_bright if idx % 2 == 0 else gold_mid)
+        r_pt = r * inch * scale
+        gap1 = (idx * 47) % 360
+        gap2 = (idx * 113 + 160) % 360
+        for seg_start in range(0, 360, 30):
+            if abs((seg_start - gap1 + 180) % 360 - 180) < 22:
+                continue
+            if abs((seg_start - gap2 + 180) % 360 - 180) < 22:
+                continue
+            cov.arc(maze_cx - r_pt, maze_cy - r_pt, maze_cx + r_pt, maze_cy + r_pt, seg_start, 31)
+
+    for idx in range(len(radii) - 1):
+        r1 = radii[idx] * inch * scale
+        r2 = radii[idx + 1] * inch * scale
+        for wall_deg in [(idx * 65 + 15) % 360, (idx * 135 + 95) % 360, (idx * 210 + 200) % 360]:
+            rad_a = math.radians(wall_deg)
+            cov.line(maze_cx + math.cos(rad_a) * r1, maze_cy + math.sin(rad_a) * r1,
+                     maze_cx + math.cos(rad_a) * r2, maze_cy + math.sin(rad_a) * r2)
+
+    steps = 28
+    for s in range(steps):
+        alpha = 0.95 * (1.0 - s / float(steps)) ** 1.4
+        cov.setFillColor(colors.Color(13/255, 13/255, 15/255, alpha=alpha))
+        strip_w = (2.1 * inch * scale) / steps
+        sx = (fcx - 1.35 * inch * scale) + s * strip_w
+        cov.rect(sx, cy - 1.6 * inch * scale, strip_w + 0.5, 3.4 * inch * scale, fill=1, stroke=0)
+    cov.restoreState()
+
+    cov.saveState()
+    cov.setStrokeColor(colors.Color(196/255, 166/255, 102/255, alpha=0.75))
+    cov.setLineWidth(1.2 * scale)
+    cov.drawPath(p, stroke=1, fill=0)
+    for s in range(20):
+        alpha = 0.96 * (1.0 - s / 20.0) ** 1.3
+        cov.setFillColor(colors.Color(13/255, 13/255, 15/255, alpha=alpha))
+        strip_w = (1.65 * inch * scale) / 20.0
+        sx = (fcx - 1.38 * inch * scale) + s * strip_w
+        cov.rect(sx, cy - 1.6 * inch * scale, strip_w + 0.5, 3.4 * inch * scale, fill=1, stroke=0)
+    cov.restoreState()
+
 def build_cover(pdf_path, pages=80):
-    # 6 x 9 in White Paper Spine = 80 * 0.002252 = 0.1802 in
-    # Full Width = 0.125 + 6.0 + 0.1802 + 6.0 + 0.125 = 12.4302 in | Height = 9.25 in
     spine = pages * 0.002252 * inch
     bleed = 0.125 * inch
     tw = 6.0 * inch
@@ -290,62 +712,42 @@ def build_cover(pdf_path, pages=80):
     CH = 9.25 * inch
 
     cov = canvas.Canvas(pdf_path, pagesize=(CW, CH))
-    obsidian = colors.Color(14/255, 16/255, 22/255)
-    gold = colors.Color(218/255, 178/255, 92/255)
-    silver = colors.Color(215/255, 220/255, 228/255)
+    matte_black = colors.Color(13/255, 13/255, 15/255)
+    gold_title = colors.Color(214/255, 184/255, 118/255)
+    gold_muted = colors.Color(178/255, 154/255, 102/255)
 
-    cov.setFillColor(obsidian)
+    cov.setFillColor(matte_black)
     cov.rect(0, 0, CW, CH, fill=1, stroke=0)
 
     front_left = bleed + tw + spine
     fcx = front_left + tw / 2
 
-    # Gold Double Frame on Front Cover
-    cov.setStrokeColor(gold)
-    cov.setLineWidth(1.8)
-    cov.rect(front_left + 0.38 * inch, bleed + 0.38 * inch, tw - 0.76 * inch, 9.0 * inch - 0.76 * inch)
+    cov.setFillColor(gold_title)
+    cov.setFont("Times-Roman", 31)
+    cov.drawCentredString(fcx, 7.62 * inch, "THE MAGNETIC")
+    cov.drawCentredString(fcx, 7.12 * inch, "SHADOW")
 
-    cov.setFillColor(gold)
-    cov.setFont("Times-Bold", 25)
-    cov.drawCentredString(fcx, 7.65 * inch, "THE MAGNETIC")
-    cov.drawCentredString(fcx, 7.22 * inch, "SHADOW")
+    draw_head_maze_emblem(cov, fcx, 4.72 * inch, scale=1.18)
 
-    cov.setFillColor(silver)
-    cov.setFont("Times-Roman", 10.5)
-    cov.drawCentredString(fcx, 6.72 * inch, "Primal Psychology, Dark Attraction Dynamics,")
-    cov.drawCentredString(fcx, 6.50 * inch, "and the Art of Emotional Sovereignty")
+    cov.setFillColor(gold_muted)
+    cov.setFont("Times-Roman", 8.8)
+    cov.drawCentredString(fcx, 2.38 * inch, "PRIMAL PSYCHOLOGY, DARK ATTRACTION DYNAMICS,")
+    cov.drawCentredString(fcx, 2.20 * inch, "AND THE ART OF EMOTIONAL SOVEREIGNTY")
 
-    # Geometric Emblem in Center
-    cov.saveState()
-    cov.setStrokeColor(gold)
-    cov.setLineWidth(1.5)
-    cy = 4.35 * inch
-    for r in [1.35, 0.95, 0.55]:
-        cov.circle(fcx, cy, r * inch, stroke=1, fill=0)
-    for deg in range(0, 360, 30):
-        a = math.radians(deg)
-        cov.line(fcx + math.cos(a) * 0.55 * inch, cy + math.sin(a) * 0.55 * inch,
-                 fcx + math.cos(a) * 1.35 * inch, cy + math.sin(a) * 1.35 * inch)
-    cov.restoreState()
+    cov.setFillColor(gold_title)
+    cov.setFont("Times-Roman", 15.5)
+    cov.drawCentredString(fcx, 1.48 * inch, "P R I M A L   P S Y C H E")
 
-    cov.setFillColor(gold)
-    cov.setFont("Times-Bold", 13)
-    cov.drawCentredString(fcx, 1.55 * inch, "Md Moinul Islam")
-    cov.setFillColor(silver)
-    cov.setFont("Times-Roman", 9)
-    cov.drawCentredString(fcx, 1.30 * inch, "PRIMAL PSYCHE")
-
-    # Back Cover
     bcx = bleed + tw / 2
-    cov.setStrokeColor(gold)
-    cov.setLineWidth(1.2)
-    cov.rect(bleed + 0.38 * inch, bleed + 0.38 * inch, tw - 0.76 * inch, 9.0 * inch - 0.76 * inch)
+    cov.setStrokeColor(colors.Color(178/255, 154/255, 102/255, alpha=0.45))
+    cov.setLineWidth(1.0)
+    cov.rect(bleed + 0.45 * inch, bleed + 0.45 * inch, tw - 0.90 * inch, 9.0 * inch - 0.90 * inch)
 
-    cov.setFillColor(gold)
-    cov.setFont("Times-Bold", 15)
-    cov.drawCentredString(bcx, 7.55 * inch, "COMMAND YOUR INNER GRAVITY")
+    cov.setFillColor(gold_title)
+    cov.setFont("Times-Roman", 16)
+    cov.drawCentredString(bcx, 7.50 * inch, "COMMAND YOUR INNER GRAVITY")
 
-    cov.setFillColor(silver)
+    cov.setFillColor(colors.Color(215/255, 212/255, 202/255))
     cov.setFont("Times-Roman", 10.5)
     blines = [
         "Most people try to influence the world by wearing a louder mask.",
@@ -355,16 +757,19 @@ def build_cover(pdf_path, pages=80):
         "• How to integrate repressed traits into unshakeable presence",
         "• Why calibrated attention creates natural polarity and intrigue",
         "• How to neutralize covert guilt loops and emotional framing",
-        "• Practical sovereignty audits and visual frameworks"
+        "• The 10 Shadow Laws & Sovereignty Field Audits"
     ]
-    by = 6.95 * inch
+    by = 6.90 * inch
     for ln in blines:
         cov.drawCentredString(bcx, by, ln)
         by -= 0.28 * inch
 
-    # Bottom-right left clean for KDP ISBN barcode
+    cov.setFillColor(gold_muted)
+    cov.setFont("Times-Roman", 10)
+    cov.drawCentredString(bcx, 3.85 * inch, "Written by Md Moinul Islam")
+    cov.drawCentredString(bcx, 3.62 * inch, "PRIMAL PSYCHE")
     cov.save()
 
 build_interior("output/The_Magnetic_Shadow_Paperback_Interior_80p.pdf", 80)
 build_cover("output/The_Magnetic_Shadow_Paperback_Cover_80p.pdf", 80)
-print("The Magnetic Shadow 6x9 Paperback Interior & Cover generated successfully!")
+print("Premium Editorial Edition (80 Pages) generated successfully!")
