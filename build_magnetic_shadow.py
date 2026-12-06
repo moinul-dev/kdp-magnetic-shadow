@@ -235,6 +235,15 @@ MUTED = colors.Color(95/255, 98/255, 108/255)
 LIGHT_BOX = colors.Color(244/255, 243/255, 239/255)
 RULE_GRAY = colors.Color(185/255, 182/255, 172/255)
 
+def draw_safe_dark_plate(c, W, H):
+    """Draws the charcoal luxury card strictly inside KDP safe margins (0.55 in) for No-Bleed compliance."""
+    pad = 0.55 * inch
+    c.setFillColor(CHARCOAL)
+    c.rect(pad, pad, W - 2 * pad, H - 2 * pad, fill=1, stroke=0)
+    c.setStrokeColor(colors.Color(214/255, 184/255, 118/255))
+    c.setLineWidth(1.0)
+    c.rect(pad + 0.08 * inch, pad + 0.08 * inch, W - 2 * (pad + 0.08 * inch), H - 2 * (pad + 0.08 * inch), fill=0, stroke=1)
+
 def draw_diagram(c, kind, cx, cy, size=1.35 * inch, dark_mode=False):
     c.saveState()
     fg = colors.white if dark_mode else INK
@@ -412,17 +421,16 @@ def build_interior(pdf_path):
     c.line(2.1 * inch, 5.12 * inch, W - 2.1 * inch, 5.12 * inch)
     c.showPage()
 
-    # Page 2: Dark Frontispiece Plate
-    c.setFillColor(CHARCOAL)
-    c.rect(0, 0, W, H, fill=1, stroke=0)
-    draw_diagram(c, "sovereign_crown", W / 2, 5.15 * inch, size=1.75 * inch, dark_mode=True)
+    # Page 2: Safe-Margin Dark Frontispiece Plate
+    draw_safe_dark_plate(c, W, H)
+    draw_diagram(c, "sovereign_crown", W / 2, 5.15 * inch, size=1.55 * inch, dark_mode=True)
     c.setFillColor(colors.white)
-    c.setFont("Times-Italic", 11.5)
+    c.setFont("Times-Italic", 11)
     c.drawCentredString(W / 2, 3.05 * inch, "“Until you make the unconscious conscious,")
-    c.drawCentredString(W / 2, 2.80 * inch, "it will direct your life and you will call it fate.”")
+    c.drawCentredString(W / 2, 2.82 * inch, "it will direct your life and you will call it fate.”")
     c.setFillColor(colors.Color(185/255, 165/255, 115/255))
     c.setFont("Helvetica-Bold", 8)
-    c.drawCentredString(W / 2, 2.40 * inch, "— CARL JUNG")
+    c.drawCentredString(W / 2, 2.42 * inch, "— CARL JUNG")
     c.showPage()
 
     # Page 3: Full Architectural Title Page
@@ -499,46 +507,44 @@ def build_interior(pdf_path):
     margin = 0.85 * inch
     tw = W - 2 * margin
 
-    # Pages 6 to 30: 5 Rich Chapters (5 pages per chapter = 25 pages)
     for ch in BOOK_DATA:
-        # Dark Chapter Opener
-        c.setFillColor(CHARCOAL)
-        c.rect(0, 0, W, H, fill=1, stroke=0)
+        # Safe-Margin Dark Chapter Opener
+        draw_safe_dark_plate(c, W, H)
         c.setFillColor(colors.Color(30/255, 33/255, 42/255))
-        c.setFont("Times-Bold", 165)
+        c.setFont("Times-Bold", 150)
         c.drawCentredString(W / 2, 5.45 * inch, ch["roman"])
 
         c.setFillColor(colors.Color(214/255, 184/255, 118/255))
         c.setFont("Helvetica-Bold", 9.5)
-        c.drawCentredString(W / 2, 7.35 * inch, ch["num"])
+        c.drawCentredString(W / 2, 7.25 * inch, ch["num"])
         c.setStrokeColor(colors.Color(214/255, 184/255, 118/255))
         c.setLineWidth(1.0)
-        c.line(2.2 * inch, 7.18 * inch, W - 2.2 * inch, 7.18 * inch)
+        c.line(2.2 * inch, 7.08 * inch, W - 2.2 * inch, 7.08 * inch)
 
         c.setFillColor(colors.white)
-        c.setFont("Times-Bold", 21)
-        t_lines = simpleSplit(ch["title"], "Times-Bold", 21, W - 1.4 * inch)
-        ty_op = 6.68 * inch
+        c.setFont("Times-Bold", 19.5)
+        t_lines = simpleSplit(ch["title"], "Times-Bold", 19.5, W - 1.7 * inch)
+        ty_op = 6.62 * inch
         for tl in t_lines:
             c.drawCentredString(W / 2, ty_op, tl)
-            ty_op -= 0.34 * inch
+            ty_op -= 0.32 * inch
 
         c.setFillColor(colors.Color(200/255, 204/255, 212/255))
-        c.setFont("Times-Italic", 11)
+        c.setFont("Times-Italic", 10.5)
         c.drawCentredString(W / 2, ty_op - 0.05 * inch, ch["subtitle"])
 
-        draw_diagram(c, ch["diagram"], W / 2, 3.85 * inch, size=1.30 * inch, dark_mode=True)
+        draw_diagram(c, ch["diagram"], W / 2, 3.90 * inch, size=1.18 * inch, dark_mode=True)
 
-        q_lines = simpleSplit(ch["opener_quote"], "Times-Italic", 10.5, W - 1.8 * inch)
-        qy_op = 1.95 * inch
+        q_lines = simpleSplit(ch["opener_quote"], "Times-Italic", 10.2, W - 2.0 * inch)
+        qy_op = 2.05 * inch
         c.setFillColor(colors.Color(214/255, 184/255, 118/255))
         for ql in q_lines:
             c.drawCentredString(W / 2, qy_op, ql)
-            qy_op -= 0.22 * inch
+            qy_op -= 0.21 * inch
 
         c.setFillColor(colors.Color(150/255, 155/255, 165/255))
         c.setFont("Times-Roman", 9)
-        c.drawCentredString(W / 2, 0.52 * inch, f"— {page_num} —")
+        c.drawCentredString(W / 2, 0.85 * inch, f"— {page_num} —")
         c.showPage(); page_num += 1
 
         # Section 1 Essay + Drop Cap + Pull Quote
@@ -622,7 +628,7 @@ def build_interior(pdf_path):
             y -= 0.14 * inch
         c.showPage(); page_num += 1
 
-    # Pages 31-34: Real-World Scenario Playbooks (4 Rich Pages)
+    # Pages 31-34: Real-World Scenario Playbooks
     for sc_title, sc_sit, sc_trap, sc_move in SCENARIOS:
         draw_running_header_footer(c, W, page_num, "TACTICAL PLAYBOOK")
         y = 7.92 * inch
@@ -646,7 +652,7 @@ def build_interior(pdf_path):
             y -= 0.35 * inch
         c.showPage(); page_num += 1
 
-    # Pages 35-38: Complete Ten Shadow Laws Master Codex (4 Pages)
+    # Pages 35-38: Complete Ten Shadow Laws Master Codex
     all_laws = []
     for ch in BOOK_DATA:
         for s in ch["sections"]:
@@ -667,7 +673,7 @@ def build_interior(pdf_path):
             y = draw_law_box(c, l_title, l_body, margin, y, tw) - 0.24 * inch
         c.showPage(); page_num += 1
 
-    # Pages 39-40: Personal Sovereignty Charter & Closing Plate (Total exact 40 Pages)
+    # Page 39: Personal Sovereignty Charter
     draw_running_header_footer(c, W, page_num, "SOVEREIGNTY CHARTER")
     y = 7.92 * inch
     c.setFillColor(INK)
@@ -687,10 +693,9 @@ def build_interior(pdf_path):
     c.drawString(margin, 1.35 * inch, "Signature: ___________________________      Date: ___________________")
     c.showPage(); page_num += 1
 
-    # Page 40: Dark Closing Colophon Plate
-    c.setFillColor(CHARCOAL)
-    c.rect(0, 0, W, H, fill=1, stroke=0)
-    draw_diagram(c, "sovereign_crown", W / 2, 5.20 * inch, size=1.45 * inch, dark_mode=True)
+    # Page 40: Safe-Margin Dark Closing Colophon Plate
+    draw_safe_dark_plate(c, W, H)
+    draw_diagram(c, "sovereign_crown", W / 2, 5.20 * inch, size=1.35 * inch, dark_mode=True)
     c.setFillColor(colors.Color(214/255, 184/255, 118/255))
     c.setFont("Times-Bold", 16)
     c.drawCentredString(W / 2, 3.25 * inch, "P R I M A L   P S Y C H E")
@@ -699,7 +704,7 @@ def build_interior(pdf_path):
     c.drawCentredString(W / 2, 2.85 * inch, "“Master your inner gravity, and the world adjusts its orbit.”")
     c.setFillColor(colors.Color(150/255, 155/255, 165/255))
     c.setFont("Times-Roman", 9)
-    c.drawCentredString(W / 2, 0.52 * inch, f"— {page_num} —")
+    c.drawCentredString(W / 2, 0.85 * inch, f"— {page_num} —")
     c.showPage()
     c.save()
 
@@ -779,8 +784,6 @@ def draw_head_maze_emblem(cov, fcx, cy, scale=1.0):
     cov.restoreState()
 
 def build_cover(pdf_path, pages=40):
-    # 6 x 9 in White Paper Spine for 40 pages = 40 * 0.002252 = 0.0901 in
-    # Full Width = 0.125 + 6.0 + 0.0901 + 6.0 + 0.125 = 12.3401 in | Height = 9.25 in
     spine = pages * 0.002252 * inch
     bleed = 0.125 * inch
     tw = 6.0 * inch
@@ -848,4 +851,4 @@ def build_cover(pdf_path, pages=40):
 
 build_interior("output/The_Magnetic_Shadow_Paperback_Interior_40p.pdf")
 build_cover("output/The_Magnetic_Shadow_Paperback_Cover_40p.pdf", 40)
-print("Clean 40-Page Premium Edition Interior & Cover generated successfully!")
+print("Safe-Margin 40-Page Edition generated successfully!")
